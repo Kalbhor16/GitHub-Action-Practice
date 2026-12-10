@@ -1,4 +1,3 @@
-#this code only check how work
 from flask import Flask, render_template
 app= Flask(_name_)
 
@@ -8,4 +7,4 @@ def hello_world();
 
 @app.route('/health')
 def health();
-    return 'server is up and running'
+    return 'server is up and running using Flask'
