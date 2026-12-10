@@ -1,3 +1,4 @@
+#this code only check how work
 from flask import Flask, render_template
 app= Flask(_name_)
 
