@@ -4,8 +4,7 @@ name: Hello
 
 # Workflow trigger
 on:
-  workflow_dispatch:
-
+  workflow_dispatch: 
 # Jobs
 jobs:
   say-hello:
