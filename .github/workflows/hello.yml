@@ -1,20 +1,19 @@
-#workflows
-# Should have name
-name: Hello
-on: 
-  workflow_dispatch: 
-#job
-#should be inside the workflow
 
+# Workflow name
+name: Hello
+
+# Workflow trigger
+on:
+  workflow_dispatch:
+
+# Jobs
 jobs:
   say-hello:
     runs-on: ubuntu-latest
+
+    # Steps
     steps:
       - name: Say hello to everyone
         run: echo "Hello Dosto"
-#steps
-#should be inside the job
 
-#action
-#should be inside the job
 
